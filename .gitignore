@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+ven/
+env/
+.venv/
+
+# Environment variables (IMPORTANT)
+.env
+
+# Chroma DB
+chroma_db/
+
+# Processed files tracking
+processed_files.json
+chat_history.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+.vscode/
